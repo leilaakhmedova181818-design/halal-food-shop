@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Пицца с курицей и грибами</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <!-- Меню -->
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li>
+            <a href="cart.html" class="cart-link">
+                🛒 Корзина
+                <span class="cart-counter" style="display:none;">0</span>
+            </a>
+        </li>
+    </ul>
+
+    <hr>
+
+    <h1>Пицца с курицей и грибами</h1>
+
+    <!-- Картинка с возможностью открытия в новом окне -->
+    <a href="pizza.jpg" target="_blank">
+        <img src="pizza.jpg" width="400" alt="Пицца с курицей и грибами">
+    </a>
+
+    <h2>Описание</h2>
+    <p class="short-description">
+        Нежное тесто, соус, сыр, халяльная курица и свежие грибы.
+        Пицца готовится в печи на дровах, что придает ей неповторимый аромат.
+    </p>
+
+    <h2>Характеристики</h2>
+    <ol class="characteristics">
+        <li>Диаметр: 30 см</li>
+        <li>Вес: 500 г</li>
+        <li>Состав: Тесто, курица, грибы, сыр, соус</li>
+        <li>Сертификат халяль: Есть</li>
+    </ol>
+
+    <h2>Подробное описание</h2>
+    <p class="detailed-description">
+        Пицца с курицей и грибами — это идеальное блюдо для семейного обеда или ужина. Дровяная печь обеспечивает равномерное приготовление и создает характерный вкус и аромат, которых не достичь в обычной духовке. Свежие ингредиенты и добросовестный подход к приготовлению делают это блюдо любимым выбором многих наших клиентов.
+    </p>
+
+    <!-- Кнопка добавления в корзину -->
+    <div class="add-to-cart-section">
+        <p class="product-price">Цена: <strong>550 ₽</strong></p>
+        <button
+            class="btn-add-to-cart"
+            onclick="addToCart('pizza', 'Пицца с курицей и грибами', 550, 'pizza.jpg')"
+        >
+            🛒 Добавить в корзину
+        </button>
+    </div>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Все права защищены</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

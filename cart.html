@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Корзина - Мир Халяльной Еды</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <!-- Меню -->
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li>
+            <a href="cart.html" class="cart-link">
+                🛒 Корзина
+                <span class="cart-counter" style="display:none;">0</span>
+            </a>
+        </li>
+    </ul>
+
+    <hr>
+
+    <h1>Корзина</h1>
+
+    <!-- Кнопка очистки корзины -->
+    <div class="cart-actions-top">
+        <button class="btn-clear-cart" onclick="clearCart()">🗑 Очистить корзину</button>
+    </div>
+
+    <!-- Контейнер для товаров корзины — заполняется через script.js -->
+    <div id="cart-container"></div>
+
+    <!-- Итоговая сумма (скрыта, если корзина пуста) -->
+    <div id="cart-total-section" style="display:none;">
+        <hr>
+        <div class="cart-total-row">
+            <span class="cart-total-label">Итого:</span>
+            <span id="cart-total" class="cart-total-value">0 ₽</span>
+        </div>
+        <button class="btn-primary cart-checkout">✅ Оформить заказ</button>
+    </div>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Все права защищены</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

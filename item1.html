@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Халяльный бургер с говядиной</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <!-- Меню -->
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li>
+            <a href="cart.html" class="cart-link">
+                🛒 Корзина
+                <span class="cart-counter" style="display:none;">0</span>
+            </a>
+        </li>
+    </ul>
+
+    <hr>
+
+    <h1>Халяльный бургер с говядиной</h1>
+
+    <!-- Картинка с возможностью открытия в новом окне -->
+    <a href="burger.jpg" target="_blank">
+        <img src="burger.jpg" width="400" alt="Халяльный бургер с говядиной">
+    </a>
+
+    <h2>Описание</h2>
+    <p class="short-description">
+        Сочный бургер с котлетой из 100% говядины, приготовленной по халяльным стандартам.
+        Свежие овощи, листья салата, фирменный соус и мягкая булочка с кунжутом.
+    </p>
+
+    <h2>Характеристики</h2>
+    <ul class="characteristics">
+        <li>Вес: 350 г</li>
+        <li>Калорийность: 650 ккал</li>
+        <li>Состав: Говядина, булочка, помидор, салат, лук, соус</li>
+        <li>Сертификат халяль: Есть</li>
+    </ul>
+
+    <h2>Подробное описание</h2>
+    <p class="detailed-description">
+        Халяльный бургер с говядиной — это отличный выбор для обеда или ужина. Мясо тщательно отобрано и приготовлено в соответствии со всеми требованиями халяльной кухни. Каждый бургер готовится свежим, что гарантирует его качество и вкусовые характеристики. Сочетание нежного мяса с хрустящими овощами и мягкой булочкой создает идеальный вкусовой баланс.
+    </p>
+
+    <!-- Кнопка добавления в корзину -->
+    <div class="add-to-cart-section">
+        <p class="product-price">Цена: <strong>350 ₽</strong></p>
+        <button
+            class="btn-add-to-cart"
+            onclick="addToCart('burger', 'Халяльный бургер с говядиной', 350, 'burger.jpg')"
+        >
+            🛒 Добавить в корзину
+        </button>
+    </div>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Все права защищены</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
